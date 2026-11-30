@@ -1,17 +1,17 @@
 {
-  "version": "v0.1.51",
+  "version": "v0.1.52",
   "images": {
     "api": {
-      "tag": "v0.1.51",
-      "digest": "sha256:2863116206dac9f5d5ef335710a6f76b6723df6b3e8f611749594db3d3b81f30"
+      "tag": "v0.1.52",
+      "digest": "sha256:175211f909883d21171df4c0f292047074776b4a43f2a59742b2173c5a0a15b2"
     },
     "worker": {
-      "tag": "v0.1.51",
-      "digest": "sha256:2863116206dac9f5d5ef335710a6f76b6723df6b3e8f611749594db3d3b81f30"
+      "tag": "v0.1.52",
+      "digest": "sha256:175211f909883d21171df4c0f292047074776b4a43f2a59742b2173c5a0a15b2"
     },
     "proxy": {
-      "tag": "v0.1.51",
-      "digest": "sha256:af92a9a6c2f758fe26adbfd959b8326b8c7e18220b0f9f24ed29518e7f66073f"
+      "tag": "v0.1.52",
+      "digest": "sha256:a8d1432639fe73acc71f673d63dce837650e01951699da5014c3e9c26b0a4d1d"
     }
   },
   "min_desk_version": null,
