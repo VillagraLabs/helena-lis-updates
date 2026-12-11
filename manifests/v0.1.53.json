@@ -1,0 +1,20 @@
+{
+  "version": "v0.1.53",
+  "images": {
+    "api": {
+      "tag": "v0.1.53",
+      "digest": "sha256:99fe1d37bfcae383d737aba1f93f6fbffe23c464c6c49e887ac0a672964e8274"
+    },
+    "worker": {
+      "tag": "v0.1.53",
+      "digest": "sha256:99fe1d37bfcae383d737aba1f93f6fbffe23c464c6c49e887ac0a672964e8274"
+    },
+    "proxy": {
+      "tag": "v0.1.53",
+      "digest": "sha256:6169b1c5cfb68065deb88ab2b7c753281774febe8c39a441e9cd166883d37e05"
+    }
+  },
+  "min_desk_version": null,
+  "requires_manual_step": false,
+  "notes": "Automated delivery release"
+}
